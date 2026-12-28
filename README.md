@@ -1,4 +1,4 @@
-# Shamira Shaheen S — Award-Level Personal Portfolio
+# Shamira Shaheen S — Personal Portfolio
 
 > **"Where pixels meet space."**  
 > Complete, production-ready personal portfolio website for **Shamira Shaheen S**, a final-year Computer Science and Design (CSD) student at Sona College of Technology, Salem. Bridging screen UI/UX design in Figma, immersive AR/VR simulation in Unity & Unreal Engine, and data analytics in Python & PostgreSQL.

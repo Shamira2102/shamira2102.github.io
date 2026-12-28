@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- Dark Mode Enforced -->
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070812">
+
+  <!-- Primary Meta Tags -->
+  <title>Shamira Shaheen S | Immersive Design Technologist</title>
+  <meta name="title" content="Shamira Shaheen S | Immersive Design Technologist">
+  <meta name="description" content="Portfolio of Shamira Shaheen S — final-year Computer Science and Design (CSD) student and Immersive Design Technologist bridging screen UI/UX design, immersive AR/VR simulation, and data analytics.">
+  <meta name="keywords" content="Shamira Shaheen, Immersive Design Technologist, UI/UX Designer, AR/VR Developer, Unity, Unreal Engine, Blender, Figma, Python, SQL, CSD, SDE, Portfolio">
+  <meta name="author" content="Shamira Shaheen S">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shamira2102.github.io/">
+  <meta property="og:title" content="Shamira Shaheen S | Immersive Design Technologist">
+  <meta property="og:description" content="Where pixels meet space. Designing screens and building interactive 3D worlds.">
+  <meta property="og:image" content="">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Shamira Shaheen S | Immersive Design Technologist">
+  <meta property="twitter:description" content="Bridging screen UI/UX design, immersive AR/VR simulations, and data engineering.">
+  <meta property="twitter:image" content="assets/images/shamira-avatar.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: Space Grotesk (Display) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Swiper.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data: JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shamira Shaheen S",
+    "jobTitle": "Immersive Design Technologist",
+    "url": "https://github.com/Shamira2102",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Salem",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "India"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Sona College of Technology, Salem"
+    },
+    "knowsAbout": [
+      "UI/UX Design",
+      "Virtual Reality",
+      "Augmented Reality",
+      "Unity",
+      "Unreal Engine",
+      "Blender",
+      "Figma",
+      "Python",
+      "SQL",
+      "Data Analytics"
+    ],
+    "sameAs": [
+      "https://github.com/Shamira2102",
+      "https://www.linkedin.com/in/shamirashaheen"
+    ]
+  }
+  </script>
+</head>
+<body class="theme-dark">
+
+  <!-- Custom Cursor Elements (Desktop only, hidden on touch) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="preloader-content">
+      <div class="preloader-monogram">
+        <span class="letter">S</span>
+        <span class="letter">S</span>
+      </div>
+      <div class="preloader-tagline">Where pixels meet space</div>
+      <div class="preloader-progress-track">
+        <div class="preloader-progress-fill" id="preloaderFill"></div>
+      </div>
+      <div class="preloader-counter" id="preloaderCounter">0%</div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       LAYERED DEEP SPACE AURORA & STAR NETWORK BACKGROUND
+       ========================================================================= -->
+  <div class="deep-space-aurora" aria-hidden="true">
+    <!-- Layer 1: Drifting Aurora Mesh Blobs -->
+    <div class="aurora-mesh">
+      <div class="aurora-blob aurora-violet"></div>
+      <div class="aurora-blob aurora-blue"></div>
+      <div class="aurora-blob aurora-teal"></div>
+      <div class="aurora-blob aurora-magenta"></div>
+    </div>
+
+    <!-- Layer 2: Interactive Star Network Canvas -->
+    <canvas id="starNetworkCanvas" class="star-network-canvas"></canvas>
+
+    <!-- Layer 3: Fading Hero Perspective Grid -->
+    <div class="perspective-grid-hero"></div>
+
+    <!-- Layer 4: Soft Film Grain Overlay -->
+    <div class="film-grain-overlay"></div>
+
+    <!-- Layer 5: Vignette Shade -->
+    <div class="vignette-mask"></div>
+  </div>
+
+  <!-- Sticky Glass Navbar (Dark Mode only - theme toggle removed) -->
+  <header class="glass-navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="#hero" class="nav-logo" aria-label="Shamira Shaheen Home">
+        <div class="logo-mark">SS</div>
+        <div class="logo-text">
+          <span class="logo-name">Shamira Shaheen</span>
+          <span class="logo-role">Immersive Design Technologist</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Navbar Actions (Resume CTA & Mobile Toggle) -->
+      <div class="nav-actions">
+        <a href="assets/resume.pdf" class="btn btn-sm btn-outline nav-resume-btn" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+          <i data-lucide="file-down"></i>
+          <span>Resume</span>
+        </a>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open mobile menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <div class="logo-mark">SS</div>
+        <button type="button" class="drawer-close-btn" id="drawerClose" aria-label="Close mobile menu">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#education" class="drawer-link">Education</a></li>
+        <li><a href="#skills" class="drawer-link">Skills</a></li>
+        <li><a href="#projects" class="drawer-link">Projects</a></li>
+        <li><a href="#experience" class="drawer-link">Experience</a></li>
+        <li><a href="#certifications" class="drawer-link">Certifications</a></li>
+        <li><a href="#achievements" class="drawer-link">Achievements</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="assets/resume.pdf" class="btn btn-primary w-full" download="Shamira_Shaheen_Resume.pdf">
+          <i data-lucide="download"></i>
+          <span>Download Resume</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+
+    <!-- =========================================================================
+         SECTION 1: HERO (With Role Lens Switcher & Expanded 14-Chip Orbit)
+         ========================================================================= -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-container">
+        
+        <!-- Left Column: Content & Lens Switcher -->
+        <div class="hero-content">
+          
+          <!-- Status Badge / Sub-label -->
+          <div class="status-badge-wrapper">
+            <div class="status-pill" id="heroStatusBadge">
+              <span class="status-dot"></span>
+              <span class="status-text">Immersive Design Technologist | UI/UX x AR/VR x Data</span>
+            </div>
+          </div>
+
+          <!-- Main Headlines -->
+          <h1 class="hero-title">
+            <span class="hero-title-line" id="heroTitleLine1">I design the screen.</span>
+            <span class="hero-title-line gradient-text" id="heroTitleLine2">I build the world behind it.</span>
+          </h1>
+
+          <!-- Typewriter Cycling Line -->
+          <div class="hero-typewriter">
+            <span class="typewriter-static">Specializing as</span>
+            <span class="typewriter-dynamic" id="typewriterText">UI/UX Designer</span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <!-- Dynamic Role Lens Summary Paragraph -->
+          <p class="hero-summary" id="heroSummary">
+            Final-year Computer Science and Design student bridging screen UI/UX design, immersive AR/VR simulation, and data analytics. Translating human-centered Figma prototypes into interactive 3D virtual systems and data platforms using Unity, Unreal Engine, Python, and SQL.
+          </p>
+
+          <!-- SIGNATURE FEATURE: ROLE LENS SWITCHER -->
+          <div class="role-lens-container" aria-label="Portfolio Perspective Switcher">
+            <span class="lens-label">View as:</span>
+            <div class="lens-pill-group" role="tablist">
+              <button type="button" class="lens-pill active" data-lens="all" role="tab" aria-selected="true">
+                <span>All</span>
+              </button>
+              <button type="button" class="lens-pill" data-lens="sde" role="tab" aria-selected="false">
+                <span>SDE</span>
+              </button>
+              <button type="button" class="lens-pill" data-lens="uiux" role="tab" aria-selected="false">
+                <span>UI/UX</span>
+              </button>
+              <button type="button" class="lens-pill" data-lens="arvr" role="tab" aria-selected="false">
+                <span>AR/VR</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Call-to-Actions -->
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary magnetic-btn">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="assets/resume.pdf" class="btn btn-glass magnetic-btn" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+              <i data-lucide="file-text"></i>
+              <span>Download Resume</span>
+            </a>
+            <button type="button" class="btn btn-ghost magnetic-btn" id="heroAssistantBtn">
+              <i data-lucide="sparkles"></i>
+              <span>Ask my assistant</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Three.js Scene & Expanded Orbit Rings -->
+        <div class="hero-visual">
+          <div class="three-scene-wrapper" id="threeSceneContainer">
+            <canvas id="threeHeroCanvas" aria-label="Interactive 3D geometry reacting to mouse"></canvas>
+            
+            <!-- Fallback Static Gradient Orb (if WebGL fails) -->
+            <div class="fallback-hero-orb" id="fallbackOrb" style="display: none;">
+              <div class="orb-core"></div>
+              <div class="orb-rings"></div>
+            </div>
+
+            <!-- Concentric Orbit Tracks with 14 Interactive Skill Chips -->
+            <div class="hero-orbit-system" id="heroOrbitTracks">
+              <!-- Dynamically populated from portfolioData.heroOrbit across rings 1, 2, and 3 -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Verified Stat Strip (Under Hero) -->
+      <div class="hero-stat-strip">
+        <div class="container">
+          <div class="stat-grid" id="statGrid">
+            <!-- Dynamically populated from portfolioData.stats -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee of Tools -->
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack">
+          <!-- Dynamically populated duplicate tool items for seamless loop -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 2: ABOUT (Rebuilt 2-Column Layout + Professional Photo Space + Toolkit)
+         ========================================================================= -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        
+        <div class="about-grid">
+          
+          <!-- Column 1: Professional Portrait Frame with Ambient Ring & Floating Badges -->
+          <div class="about-visual-col">
+            <div class="portrait-card-wrapper" id="portraitCardWrapper">
+              <!-- Slim Rotating Ambient Ring Behind Frame -->
+              <div class="portrait-ambient-ring" aria-hidden="true"></div>
+              
+              <!-- Main 4:5 Portrait Frame with Gradient Border -->
+              <div class="portrait-frame">
+                <img 
+                  src="assets/images/profile.png" 
+                  alt="Portrait of Shamira Shaheen S" 
+                  class="portrait-img" 
+                  id="aboutPortraitImg"
+                  loading="lazy"
+                >
+                <!-- Fallback card shown if profile.png is missing or fails to load -->
+                <div class="portrait-fallback-card" id="portraitFallbackCard" style="display: none;">
+                  <div class="fallback-avatar-mark">SS</div>
+                  <h4 class="fallback-name">Shamira Shaheen S</h4>
+                  <p class="fallback-hint">Add your photo at <code>assets/images/profile.png</code></p>
+                </div>
+              </div>
+
+              <!-- Floating Badges Overlapping Frame Edges -->
+              <div class="floating-badge badge-uiux" aria-hidden="true">
+                <i data-lucide="layout"></i>
+                <span>UI/UX</span>
+              </div>
+              <div class="floating-badge badge-arvr" aria-hidden="true">
+                <i data-lucide="box"></i>
+                <span>AR/VR</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: First-Person Narrative, How I Think, Quick Facts & CTAs -->
+          <div class="about-content-col">
+            <div class="about-eyebrow" id="aboutEyebrow">ABOUT ME</div>
+            <h2 class="about-headline">
+              <span id="aboutHeadlineFirst">Designing how it feels.</span>
+              <span class="gradient-text" id="aboutHeadlineSecond">Building how it works.</span>
+            </h2>
+
+            <!-- Three Short Paragraphs in Confident First Person -->
+            <div class="about-paragraphs" id="aboutParagraphs">
+              <!-- Rendered from portfolioData.about.paragraphs -->
+            </div>
+
+            <!-- "How I think" Row of 3 Glass Cards -->
+            <div class="how-i-think-grid" id="howIThinkGrid">
+              <!-- Rendered from portfolioData.about.howIThink -->
+            </div>
+
+            <!-- Quick Facts Chip Row -->
+            <div class="about-quick-facts" id="aboutQuickFacts">
+              <!-- Rendered from portfolioData.about.quickFacts -->
+            </div>
+
+            <!-- CTAs -->
+            <div class="about-actions">
+              <a href="assets/resume.pdf" class="btn btn-primary" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+                <i data-lucide="download"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <i data-lucide="mail"></i>
+                <span>Let's Connect</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- "My Toolkit" Labeled Skill Rows (Placed under About text, full width on mobile) -->
+        <div class="my-toolkit-section">
+          <div class="toolkit-glass-card glass-card">
+            <div class="toolkit-card-header">
+              <div class="toolkit-icon-badge">
+                <i data-lucide="wrench"></i>
+              </div>
+              <div>
+                <h3 class="toolkit-card-title">My Toolkit</h3>
+                <p class="toolkit-card-subtitle">Technologies and disciplines I actively design and build with.</p>
+              </div>
+            </div>
+            <div class="toolkit-rows-container" id="toolkitRowsContainer">
+              <!-- Rendered dynamically from portfolioData.toolkit -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 3: EDUCATION (Animated Vertical Timeline)
+         ========================================================================= -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="graduation-cap"></i>
+            <span>Academic Background</span>
+          </div>
+          <h2 class="section-title">Education & Foundation</h2>
+          <p class="section-subtitle">A balanced curriculum across computing, algorithms, HCI, and visual design.</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line"></div>
+          <div class="timeline-nodes" id="educationTimeline">
+            <!-- Dynamically populated from portfolioData.education -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 4: SKILLS (Tiers: Core / Working / Familiar & Constellation View)
+         ========================================================================= -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="cpu"></i>
+            <span>Capabilities</span>
+          </div>
+          <h2 class="section-title">Technical & Design Toolkit</h2>
+          <p class="section-subtitle">Strictly honest skill levels (Core · Working · Familiar) without fabricated percentages.</p>
+        </div>
+
+        <!-- Skills View Mode Switcher: Category Grid vs Interactive Constellation -->
+        <div class="skills-controls">
+          <div class="skills-category-tabs" id="skillTabs" role="tablist">
+            <!-- Dynamically populated tabs -->
+          </div>
+
+          <div class="view-mode-toggle">
+            <button type="button" class="view-btn active" id="btnSkillGrid" aria-label="Grid View">
+              <i data-lucide="layout-grid"></i>
+              <span>Categorized</span>
+            </button>
+            <button type="button" class="view-btn" id="btnSkillConstellation" aria-label="Constellation View">
+              <i data-lucide="share-2"></i>
+              <span>Constellation</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 1. Categorized Grid View -->
+        <div class="skills-grid-view active" id="skillsGridView">
+          <!-- Dynamically populated skill category cards -->
+        </div>
+
+        <!-- 2. Interactive Constellation Canvas View -->
+        <div class="skills-constellation-view" id="skillsConstellationView">
+          <div class="constellation-canvas-card">
+            <canvas id="constellationCanvas" aria-label="Interactive skill node constellation"></canvas>
+            <div class="constellation-legend">
+              <div class="legend-item"><span class="legend-dot core"></span> Core Mastery</div>
+              <div class="legend-item"><span class="legend-dot working"></span> Working Proficiency</div>
+              <div class="legend-item"><span class="legend-dot familiar"></span> Familiar Tech</div>
+            </div>
+            <div class="constellation-hint">Drag nodes or hover over them to view skill relations</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 5: PROJECTS (Featured Swiper + Responsive Grid + Modals)
+         ========================================================================= -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="folder-git-2"></i>
+            <span>Centerpiece Portfolio</span>
+          </div>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Real-world applications spanning VR simulation, product UX, and data analytics.</p>
+        </div>
+
+        <!-- Filter Controls & View Toggle -->
+        <div class="projects-toolbar">
+          <div class="project-filter-tabs" id="projectFilterTabs" role="tablist">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+            <button type="button" class="filter-tab" data-filter="arvr" role="tab" aria-selected="false">AR/VR Simulations</button>
+            <button type="button" class="filter-tab" data-filter="uiux" role="tab" aria-selected="false">UI/UX Product Design</button>
+            <button type="button" class="filter-tab" data-filter="analytics" role="tab" aria-selected="false">Data Analytics</button>
+          </div>
+
+          <div class="project-layout-toggle">
+            <button type="button" class="layout-btn active" id="btnProjectsCarousel" title="Carousel View" aria-label="Carousel View">
+              <i data-lucide="gallery-horizontal"></i>
+            </button>
+            <button type="button" class="layout-btn" id="btnProjectsGrid" title="Grid View" aria-label="Grid View">
+              <i data-lucide="grid"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- 1. Featured Swiper Carousel -->
+        <div class="projects-carousel-container active" id="projectsCarouselView">
+          <div class="swiper projectsSwiper">
+            <div class="swiper-wrapper" id="projectsCarouselWrapper">
+              <!-- Dynamically populated Swiper slide project cards -->
+            </div>
+            <!-- Swiper Controls -->
+            <div class="swiper-navigation-group">
+              <button type="button" class="swiper-nav-btn swiper-prev-btn" aria-label="Previous Project">
+                <i data-lucide="chevron-left"></i>
+              </button>
+              <div class="swiper-pagination"></div>
+              <button type="button" class="swiper-nav-btn swiper-next-btn" aria-label="Next Project">
+                <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Responsive Grid View (Available via toggle) -->
+        <div class="projects-grid-container" id="projectsGridView">
+          <!-- Dynamically populated grid project cards -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 6: EXPERIENCE (Featured Fusion VR Internship Timeline Card)
+         ========================================================================= -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="briefcase"></i>
+            <span>Professional Experience</span>
+          </div>
+          <h2 class="section-title">Industry Internship</h2>
+          <p class="section-subtitle">Real-world immersive engineering for healthcare applications.</p>
+        </div>
+
+        <div class="experience-showcase" id="experienceCard">
+          <!-- Dynamically populated from portfolioData.experience -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 7: CERTIFICATIONS (Auto-Scrolling Swiper)
+         ========================================================================= -->
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="award"></i>
+            <span>Verified Credentials</span>
+          </div>
+          <h2 class="section-title">Industry Certifications</h2>
+          <p class="section-subtitle">Accreditations from Infosys, NASSCOM, Unity Technologies, and NPTEL.</p>
+        </div>
+
+        <div class="certifications-slider-wrapper">
+          <div class="swiper certsSwiper">
+            <div class="swiper-wrapper" id="certsWrapper">
+              <!-- Dynamically populated from portfolioData.certifications -->
+            </div>
+            <div class="swiper-pagination certs-pagination"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 8: ACHIEVEMENTS (Trophy Cards with subtle shimmer)
+         ========================================================================= -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="trophy"></i>
+            <span>Milestones & Recognitions</span>
+          </div>
+          <h2 class="section-title">Honors & Competitions</h2>
+          <p class="section-subtitle">Demonstrated excellence in hackathons, game design, and academic standings.</p>
+        </div>
+
+        <div class="achievements-grid" id="achievementsGrid">
+          <!-- Dynamically populated from portfolioData.achievements -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 9: EXTRA SECTIONS (Workflow & Value Proposition)
+         ========================================================================= -->
+    <section class="section workflow-section" id="workflow">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="git-commit"></i>
+            <span>My Process</span>
+          </div>
+          <h2 class="section-title">How I Work</h2>
+          <p class="section-subtitle">A deliberate 4-stage execution model bridging discovery to polished code.</p>
+        </div>
+
+        <div class="workflow-strip" id="workflowStrip">
+          <!-- Dynamically populated from portfolioData.workflow -->
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="sparkles"></i>
+            <span>Value Proposition</span>
+          </div>
+          <h2 class="section-title">What I Can Do For Your Team</h2>
+          <p class="section-subtitle">Bridging design sensibility with engineering implementation.</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Dynamically populated from portfolioData.services -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Testimonials Section (Rendered ONLY if entries exist in data.js) -->
+    <section class="section testimonials-section" id="testimonials" style="display: none;">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="message-square"></i>
+            <span>Recommendations</span>
+          </div>
+          <h2 class="section-title">Kind Words</h2>
+        </div>
+        <div class="testimonials-carousel" id="testimonialsCarousel"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 10: CONTACT
+         ========================================================================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="mail"></i>
+            <span>Get In Touch</span>
+          </div>
+          <h2 class="section-title">Let's Build Something Meaningful</h2>
+          <p class="section-subtitle">Open to Software Development Engineering (SDE), UI/UX Design, and AR/VR roles.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Left: Direct Channels & Information -->
+          <div class="contact-info-card">
+            <div class="contact-header">
+              <div class="availability-badge">
+                <span class="status-dot"></span>
+                <span>Graduating 2027 · Open to Opportunities</span>
+              </div>
+              <h3>Reach Out Directly</h3>
+              <p>Whether you have an open position, an immersive XR project, or simply want to discuss design-development workflows, I'd love to connect.</p>
+            </div>
+
+            <div class="contact-details-list">
+              <!-- Obfuscated Email Markup to reduce automated scrapers -->
+              <div class="contact-item">
+                <div class="contact-icon"><i data-lucide="mail"></i></div>
+                <div class="contact-meta">
+                  <span class="contact-label">Email</span>
+                  <a href="#" class="contact-value" id="obfuscatedEmailLink" title="Click to send email">
+                    <span id="obfuscatedEmailDisplay">Loading email...</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Phone (shown strictly inside contact section) -->
+              <div class="contact-item">
+                <div class="contact-icon"><i data-lucide="phone"></i></div>
+                <div class="contact-meta">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919500785279" class="contact-value">+91 9500785279</a>
+                </div>
+              </div>
+
+              <!-- Location -->
+              <div class="contact-item">
+                <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                <div class="contact-meta">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Salem, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Row -->
+            <div class="contact-socials">
+              <span class="socials-label">Connect Online:</span>
+              <div class="social-links-pills">
+                <a href="https://github.com/Shamira2102" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub Profile">
+                  <i data-lucide="github"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/shamirashaheen" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn Profile">
+                  <i data-lucide="linkedin"></i>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Right: Formspree / EmailJS validated Form -->
+          <div class="contact-form-card">
+            <form id="contactForm" action="https://formspree.io/f/shamirarahim05@gmail.com" method="POST" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contactName" class="form-label">Your Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i data-lucide="user" class="input-icon"></i>
+                  <input type="text" id="contactName" name="name" class="form-input" placeholder="e.g. Maya Patel" required autocomplete="name">
+                </div>
+                <div class="form-error" id="nameError">Please enter your name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Your Email <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i data-lucide="at-sign" class="input-icon"></i>
+                  <input type="email" id="contactEmail" name="_replyto" class="form-input" placeholder="name@company.com" required autocomplete="email">
+                </div>
+                <div class="form-error" id="emailError">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" class="form-label">Subject / Role Domain</label>
+                <div class="input-wrapper">
+                  <i data-lucide="tag" class="input-icon"></i>
+                  <select id="contactSubject" name="subject" class="form-input form-select">
+                    <option value="Immersive Technologist Role">Immersive Design Technologist Role</option>
+                    <option value="SDE Opportunity">SDE Opportunity</option>
+                    <option value="UI/UX Role">UI/UX Role</option>
+                    <option value="AR/VR Project">AR/VR Simulation Project</option>
+                    <option value="General Collaboration">General Inquiries / Collaboration</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Message <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <textarea id="contactMessage" name="message" rows="5" class="form-input form-textarea" placeholder="Tell me about your team, project, or opportunity..." required></textarea>
+                </div>
+                <div class="form-error" id="messageError">Please write a brief message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full magnetic-btn" id="contactSubmitBtn">
+                <span class="btn-text">Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="alert" style="display: none;"></div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="glass-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-mark">SS</div>
+          <span class="brand-title">Shamira Shaheen S</span>
+          <p class="brand-tagline">Where pixels meet space. Designing screens and building interactive 3D worlds.</p>
+        </div>
+        <div class="footer-nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          Designed &amp; built by <strong>Shamira Shaheen S</strong> · Immersive Design Technologist &copy; <span id="currentYear">2026</span>.
+        </p>
+        <div class="footer-socials">
+          <a href="https://github.com/Shamira2102" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="https://www.linkedin.com/in/shamirashaheen" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="mailto:shamirarahim05@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL 1: PROJECT CASE STUDY MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog case-study-dialog">
+      <div class="modal-content glass-card">
+        <div class="modal-header">
+          <div>
+            <span class="modal-badge" id="modalCategory">Category</span>
+            <h3 class="modal-title" id="modalTitle">Project Title</h3>
+            <p class="modal-subtitle" id="modalSubtitle">Subtitle</p>
+          </div>
+          <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close Case Study Modal">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="case-study-section">
+            <h4><i data-lucide="alert-circle"></i> Problem &amp; Context</h4>
+            <p id="modalProblem"></p>
+          </div>
+
+          <div class="case-study-section">
+            <h4><i data-lucide="check-square"></i> Verified Technical Highlights</h4>
+            <ul class="modal-bullets-list" id="modalBullets"></ul>
+          </div>
+
+          <div class="case-study-section">
+            <h4><i data-lucide="user-check"></i> My Role &amp; Contribution</h4>
+            <p id="modalRole"></p>
+          </div>
+
+          <div class="case-study-section">
+            <h4><i data-lucide="wrench"></i> Tools &amp; Technologies</h4>
+            <div class="modal-tech-chips" id="modalTools"></div>
+          </div>
+
+          <div class="case-study-section">
+            <h4><i data-lucide="git-merge"></i> Architecture &amp; Process</h4>
+            <div class="process-steps-list" id="modalProcess"></div>
+          </div>
+
+          <div class="case-study-section">
+            <h4><i data-lucide="check-circle-2"></i> Result &amp; Key Takeaways</h4>
+            <p id="modalOutcome"></p>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <a href="#" class="btn btn-primary" id="modalDemoLink" target="_blank" rel="noopener">
+            <i data-lucide="external-link"></i>
+            <span>Open Link</span>
+          </a>
+          <button type="button" class="btn btn-outline" id="modalDoneBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 2: UNIVERSAL VIDEO / DEMO MODAL (Supports YouTube, Drive, and .mp4)
+       ========================================================================= -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" aria-hidden="true">
+    <div class="modal-dialog video-dialog">
+      <div class="modal-content glass-card">
+        <div class="modal-header">
+          <h3 class="modal-title" id="videoModalTitle">Watch Demo</h3>
+          <button type="button" class="modal-close-btn" id="videoModalCloseBtn" aria-label="Close Video Modal">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <div class="modal-body video-modal-body">
+          <div class="video-player-container" id="videoPlayerContainer">
+            <!-- HTML5 Video Player -->
+            <video id="modalVideoPlayer" controls playsinline preload="metadata" style="display: none;">
+              <source src="" type="video/mp4" id="modalVideoSource">
+              Your browser does not support HTML5 video.
+            </video>
+
+            <!-- Responsive Iframe for YouTube and Google Drive -->
+            <iframe 
+              id="modalVideoIframe" 
+              src="" 
+              title="Project Demo Video" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              allowfullscreen
+              style="display: none;"
+            ></iframe>
+
+            <!-- Fallback notice shown if no video URL is provided -->
+            <div class="video-placeholder-notice" id="videoPlaceholderNotice" style="display: none;">
+              <i data-lucide="video" class="notice-icon"></i>
+              <h4>Demo Video Coming Soon</h4>
+              <p>The demonstration video for this project will be available shortly. In the meantime, you can inspect the code repository and detailed case study.</p>
+              <a href="https://github.com/Shamira2102" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                <i data-lucide="github"></i>
+                <span>Explore Source Code</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer" id="videoModalFooter" style="display: none;">
+          <a href="#" class="btn btn-sm btn-outline" id="videoExternalLink" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="external-link"></i>
+            <span>Open in New Tab</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       BACK TO TOP FLOATING BUTTON
+       ========================================================================= -->
+  <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Back to top of page" title="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- =========================================================================
+       INTERACTIVE CHATBOT (Shamira's Portfolio Assistant)
+       ========================================================================= -->
+  <aside class="chatbot-wrapper" aria-label="Interactive Portfolio Assistant">
+    
+    <!-- Greeting Bubble -->
+    <div class="chatbot-greeting-bubble" id="chatGreeting" role="tooltip">
+      <span>Hi! Ask me about Shamira 👋</span>
+      <button type="button" class="bubble-close" id="chatGreetingClose" aria-label="Dismiss greeting">&times;</button>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button type="button" class="chatbot-trigger-btn" id="chatTriggerBtn" aria-expanded="false" aria-controls="chatPanel" aria-label="Open assistant chat">
+      <div class="chat-btn-icon">
+        <i data-lucide="sparkles" class="icon-sparkles"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </div>
+      <span class="chat-pulse-ring" aria-hidden="true"></span>
+    </button>
+
+    <!-- Glass Chat Panel -->
+    <div class="chatbot-panel glass-card" id="chatPanel" aria-hidden="true">
+      
+      <!-- Panel Header -->
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">
+            <img src="assets/images/shamira-avatar.svg" alt="Shamira Assistant Avatar">
+            <span class="online-indicator" aria-label="Online"></span>
+          </div>
+          <div class="chat-header-meta">
+            <h4 class="chat-assistant-name">Shamira's Assistant</h4>
+            <span class="chat-assistant-status">Active · Knowledge base loaded</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button type="button" class="chat-action-btn" id="chatClearBtn" title="Clear chat history" aria-label="Clear chat">
+            <i data-lucide="trash-2"></i>
+          </button>
+          <button type="button" class="chat-action-btn" id="chatMinimizeBtn" title="Minimize chat" aria-label="Minimize chat">
+            <i data-lucide="minus"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Messages Stream -->
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"></div>
+
+      <!-- Quick Reply Suggestions -->
+      <div class="chat-quick-replies" id="chatQuickReplies">
+        <button type="button" class="quick-chip" data-query="Projects">🚀 Projects</button>
+        <button type="button" class="quick-chip" data-query="Skills">🛠️ Skills</button>
+        <button type="button" class="quick-chip" data-query="Internship">💼 Internship</button>
+        <button type="button" class="quick-chip" data-query="Education">🎓 Education</button>
+        <button type="button" class="quick-chip" data-query="Certifications">📜 Certifications</button>
+        <button type="button" class="quick-chip" data-query="Achievements">🏆 Achievements</button>
+        <button type="button" class="quick-chip" data-query="Hire me">✉️ Hire Shamira</button>
+        <button type="button" class="quick-chip" data-query="Resume">📄 Resume</button>
+      </div>
+
+      <!-- Chat Input Area -->
+      <form class="chat-input-form" id="chatInputForm">
+        <input type="text" id="chatInputField" class="chat-input" placeholder="Ask about her skills, projects, VR work..." autocomplete="off">
+        <button type="submit" class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       CDN SCRIPTS
+       ========================================================================= -->
+  <!-- 1. Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- 2. GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- 3. Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- 4. Three.js (Hero 3D Spatial Scene) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- 5. Swiper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- 6. Canvas Confetti (Easter Egg) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <!-- Portfolio Logic Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+
+</body>
+</html>

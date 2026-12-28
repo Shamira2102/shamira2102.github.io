@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="space-bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#1C2541"/>
+    </linearGradient>
+    <linearGradient id="orbit-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="hazard-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F87171"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <filter id="asteroid-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#space-bg)"/>
+
+  <!-- Distant Stars -->
+  <g fill="#FFF" opacity="0.6">
+    <circle cx="120" cy="80" r="1"/>
+    <circle cx="250" cy="40" r="1.5"/>
+    <circle cx="680" cy="90" r="1"/>
+    <circle cx="720" cy="220" r="1.5"/>
+    <circle cx="180" cy="320" r="1"/>
+    <circle cx="580" cy="380" r="1.5"/>
+    <circle cx="340" cy="70" r="2" opacity="0.8"/>
+  </g>
+
+  <!-- Orbital Trajectory Ellipses -->
+  <ellipse cx="400" cy="230" rx="260" ry="110" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.4"/>
+  <ellipse cx="400" cy="230" rx="170" ry="70" fill="none" stroke="#818CF8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.5"/>
+
+  <!-- Earth in Center -->
+  <circle cx="400" cy="230" r="28" fill="#0284C7" filter="url(#asteroid-glow)"/>
+  <path d="M 385 220 Q 395 215 405 225 Q 415 220 420 230 Q 405 245 390 235 Z" fill="#10B981" opacity="0.8"/>
+  <text x="400" y="275" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600" fill="#93C5FD" text-anchor="middle">EARTH (1.00 AU)</text>
+
+  <!-- Near-Earth Asteroid (PHA - Potentially Hazardous) -->
+  <g transform="translate(560, 160)">
+    <polygon points="0,15 15,0 35,8 42,28 25,40 5,30" fill="#94A3B8" stroke="url(#hazard-red)" stroke-width="2" filter="url(#asteroid-glow)"/>
+    <!-- Velocity Vector -->
+    <line x1="42" y1="28" x2="80" y2="45" stroke="#EF4444" stroke-width="2" stroke-dasharray="3 3"/>
+    <polygon points="82,46 72,40 76,49" fill="#EF4444"/>
+    <!-- Telemetry Tag -->
+    <rect x="-30" y="-35" width="120" height="24" rx="6" fill="rgba(15, 23, 42, 0.9)" stroke="#EF4444" stroke-width="1"/>
+    <text x="30" y="-20" font-family="'Inter', sans-serif" font-size="9" font-weight="bold" fill="#FCA5A5" text-anchor="middle">NEO-2024 XR · HAZARD</text>
+  </g>
+
+  <!-- Data Analytics Telemetry HUD Chart Overlay (Left) -->
+  <g transform="translate(100, 130)">
+    <rect width="180" height="120" rx="10" fill="rgba(15, 23, 42, 0.75)" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
+    <text x="14" y="24" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="bold" fill="#38BDF8">NASA NeoWs VELOCITY</text>
+    <!-- Bar charts -->
+    <rect x="20" y="70" width="16" height="30" fill="#0284C7"/>
+    <rect x="45" y="55" width="16" height="45" fill="#38BDF8"/>
+    <rect x="70" y="40" width="16" height="60" fill="#F59E0B"/>
+    <rect x="95" y="30" width="16" height="70" fill="#EF4444"/>
+    <rect x="120" y="50" width="16" height="50" fill="#38BDF8"/>
+    <rect x="145" y="65" width="16" height="35" fill="#0284C7"/>
+    <line x1="14" y1="102" x2="166" y2="102" stroke="#475569" stroke-width="1"/>
+  </g>
+
+  <!-- Category Badge -->
+  <rect x="40" y="40" width="165" height="32" rx="16" fill="rgba(56, 189, 248, 0.15)" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1"/>
+  <circle cx="56" cy="56" r="4" fill="#38BDF8"/>
+  <text x="68" y="60" font-family="'Space Grotesk', system-ui, sans-serif" font-size="12" font-weight="600" fill="#BAE6FD">DATA ANALYTICS</text>
+
+  <!-- Tech tags bottom -->
+  <g transform="translate(40, 390)">
+    <rect x="0" y="0" width="75" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="37" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">Python</text>
+    <rect x="85" y="0" width="115" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="142" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">NASA NeoWs</text>
+    <rect x="210" y="0" width="115" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="267" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">PostgreSQL</text>
+  </g>
+</svg>

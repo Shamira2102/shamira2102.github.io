@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-grad-1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#0A0B14"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="pulse-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="vr-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg-grad-1)"/>
+
+  <!-- Subtle Perspective Grid -->
+  <g opacity="0.15" stroke="#38BDF8" stroke-width="1">
+    <line x1="0" y1="350" x2="800" y2="350" />
+    <line x1="0" y1="380" x2="800" y2="380" />
+    <line x1="0" y1="410" x2="800" y2="410" />
+    <line x1="400" y1="200" x2="0" y2="450" />
+    <line x1="400" y1="200" x2="200" y2="450" />
+    <line x1="400" y1="200" x2="400" y2="450" />
+    <line x1="400" y1="200" x2="600" y2="450" />
+    <line x1="400" y1="200" x2="800" y2="450" />
+  </g>
+
+  <!-- Ambient Glow Circles -->
+  <circle cx="400" cy="210" r="140" fill="#EC4899" opacity="0.12" filter="url(#soft-glow)" />
+  <circle cx="280" cy="180" r="90" fill="#3B82F6" opacity="0.15" filter="url(#soft-glow)" />
+
+  <!-- ECG Heartbeat Line -->
+  <path d="M 120 230 L 260 230 L 290 230 L 310 180 L 335 290 L 360 130 L 385 270 L 405 210 L 425 240 L 440 230 L 680 230" 
+        stroke="url(#pulse-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft-glow)" />
+
+  <!-- VR Headset Silhouette / Wireframe -->
+  <g transform="translate(320, 110)">
+    <rect x="0" y="0" width="160" height="85" rx="24" fill="#0A0B14" stroke="url(#vr-cyan)" stroke-width="2.5" opacity="0.95" />
+    <!-- Visor Accent -->
+    <path d="M 20 42 Q 80 50 140 42" stroke="#06B6D4" stroke-width="3" stroke-linecap="round" filter="url(#soft-glow)" />
+    <!-- Headset Strap -->
+    <path d="M 0 35 C -30 35, -45 50, -50 70" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+    <path d="M 160 35 C 190 35, 205 50, 210 70" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+    <!-- Status LED -->
+    <circle cx="80" cy="20" r="3" fill="#10B981" filter="url(#soft-glow)" />
+  </g>
+
+  <!-- CPR Compression Cadence / UI Rings -->
+  <circle cx="400" cy="300" r="35" stroke="#EC4899" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6"/>
+  <circle cx="400" cy="300" r="22" stroke="#38BDF8" stroke-width="2" opacity="0.8"/>
+  <circle cx="400" cy="300" r="6" fill="#EF4444" filter="url(#soft-glow)"/>
+
+  <!-- Hands / Interaction Target Indicator -->
+  <text x="400" y="365" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="middle" letter-spacing="3">100-120 COMPRESSIONS / MIN</text>
+
+  <!-- Badge Top Left -->
+  <rect x="40" y="40" width="115" height="32" rx="16" fill="rgba(239, 68, 68, 0.15)" stroke="rgba(239, 68, 68, 0.4)" stroke-width="1"/>
+  <circle cx="56" cy="56" r="4" fill="#EF4444"/>
+  <text x="68" y="60" font-family="'Space Grotesk', system-ui, sans-serif" font-size="12" font-weight="600" fill="#FCA5A5">BLS VR SIM</text>
+
+  <!-- Technology Badges Bottom -->
+  <g transform="translate(40, 390)">
+    <rect x="0" y="0" width="75" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="37" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">Unity VR</text>
+    <rect x="85" y="0" width="75" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="122" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">Blender</text>
+    <rect x="170" y="0" width="105" height="24" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="222" y="16" font-family="'Inter', sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">XR Interaction</text>
+  </g>
+</svg>

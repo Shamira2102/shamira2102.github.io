@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <defs>
+    <linearGradient id="fusion-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <!-- Logo Icon: Fusion Atomic Orbit Rings -->
+  <g transform="translate(10, 8)">
+    <circle cx="22" cy="22" r="18" fill="none" stroke="url(#fusion-grad)" stroke-width="2.5" opacity="0.8"/>
+    <ellipse cx="22" cy="22" rx="20" ry="8" fill="none" stroke="#06B6D4" stroke-width="2" transform="rotate(-30 22 22)"/>
+    <ellipse cx="22" cy="22" rx="20" ry="8" fill="none" stroke="#8B5CF6" stroke-width="2" transform="rotate(30 22 22)"/>
+    <circle cx="22" cy="22" r="5" fill="#3B82F6"/>
+  </g>
+  <!-- Text -->
+  <text x="64" y="32" font-family="'Space Grotesk', system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC" letter-spacing="1">FUSION <tspan fill="url(#fusion-grad)">VR</tspan></text>
+  <text x="65" y="46" font-family="'Inter', sans-serif" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="2">CHENNAI · XR LABS</text>
+</svg>

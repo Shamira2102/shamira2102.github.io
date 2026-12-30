@@ -474,14 +474,24 @@ function applyRoleLens(lens) {
     }
   }
 
-  // Update Resume download buttons dynamically based on active lens
+  // Update dynamic Resume download buttons (Hero & About) based on active lens.
+  // The navbar Resume button stays pinned to the SDE resume (data-fixed-resume="true").
   if (lensData.resumePath) {
-    document.querySelectorAll('a[download*="Resume"]').forEach(btn => {
+    const safeFilename = lensData.resumeFile || `Shamira_Shaheen_${lensData.label.replace(/[^a-zA-Z0-9]+/g, '_')}_Resume.pdf`;
+    const btnText = lens === 'all' ? 'Download Resume' : `Download ${lensData.label} Resume`;
+
+    document.querySelectorAll('a[data-dynamic-resume="true"]').forEach(btn => {
       btn.href = lensData.resumePath;
-      const cleanLabel = lensData.label.replace(/\s+/g, '_');
-      btn.setAttribute('download', `Shamira_Shaheen_${cleanLabel}_Resume.pdf`);
+      btn.setAttribute('download', safeFilename);
+      const span = btn.querySelector('span');
+      if (span) span.textContent = btnText;
     });
   }
+
+  // Highlight matching role card inside the Resume section
+  document.querySelectorAll('.resume-role-card').forEach(card => {
+    card.classList.toggle('active-role', card.getAttribute('data-resume-role') === lens);
+  });
 }
 
 /* ==============================================================================

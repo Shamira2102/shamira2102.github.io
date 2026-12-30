@@ -154,7 +154,7 @@
 
       <!-- Navbar Actions (Resume CTA & Mobile Toggle) -->
       <div class="nav-actions">
-        <a href="assets/resume.pdf" class="btn btn-sm btn-outline nav-resume-btn" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+        <a href="assets/resume-sde.pdf" class="btn btn-sm btn-outline nav-resume-btn" download="Shamira_Shaheen_SDE_Resume.pdf" data-fixed-resume="true" title="Download SDE Resume" aria-label="Download SDE Resume">
           <i data-lucide="file-down"></i>
           <span>Resume</span>
         </a>
@@ -190,7 +190,7 @@
         <li><a href="#contact" class="drawer-link">Contact</a></li>
       </ul>
       <div class="drawer-footer">
-        <a href="assets/resume.pdf" class="btn btn-primary w-full" download="Shamira_Shaheen_Resume.pdf">
+        <a href="assets/resume-sde.pdf" class="btn btn-primary w-full" download="Shamira_Shaheen_SDE_Resume.pdf" data-fixed-resume="true" aria-label="Download SDE Resume">
           <i data-lucide="download"></i>
           <span>Download Resume</span>
         </a>
@@ -260,7 +260,7 @@
               <span>View Projects</span>
               <i data-lucide="arrow-right"></i>
             </a>
-            <a href="assets/resume.pdf" class="btn btn-glass magnetic-btn" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+            <a href="assets/resume-sde.pdf" class="btn btn-glass magnetic-btn" download="Shamira_Shaheen_SDE_Resume.pdf" data-dynamic-resume="true">
               <i data-lucide="file-text"></i>
               <span>Download Resume</span>
             </a>
@@ -377,7 +377,7 @@
 
             <!-- CTAs -->
             <div class="about-actions">
-              <a href="assets/resume.pdf" class="btn btn-primary" download="Shamira_Shaheen_Resume.pdf" target="_blank" rel="noopener">
+              <a href="assets/resume-sde.pdf" class="btn btn-primary" download="Shamira_Shaheen_SDE_Resume.pdf" data-dynamic-resume="true">
                 <i data-lucide="download"></i>
                 <span>Download Resume</span>
               </a>
@@ -678,6 +678,112 @@
     </section>
 
     <!-- =========================================================================
+         SECTION: RESUMES (Role-Tailored Downloads: SDE, UI/UX, AR/VR)
+         ========================================================================= -->
+    <section class="section resume-section" id="resume">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="file-text"></i>
+            <span>Tailored Resumes</span>
+          </div>
+          <h2 class="section-title">Download by Role</h2>
+          <p class="section-subtitle">Choose the resume tailored to the role you are hiring for. The navbar button defaults to my SDE resume.</p>
+        </div>
+
+        <div class="resume-cards-grid">
+
+          <!-- SDE Resume Card -->
+          <div class="resume-role-card glass-card" data-resume-role="sde">
+            <div class="resume-card-top">
+              <div class="resume-role-icon icon-sde">
+                <i data-lucide="code-2"></i>
+              </div>
+              <span class="resume-role-badge">Default</span>
+            </div>
+            <h3 class="resume-role-title">SDE</h3>
+            <p class="resume-role-subtitle">Software Development Engineer</p>
+            <p class="resume-role-desc">Focused on Python, Java, C#, SQL, Data Structures, OOP, and full-stack/analytics engineering projects.</p>
+            <div class="resume-highlights">
+              <span class="resume-chip">AstroInsight</span>
+              <span class="resume-chip">LifeSaver</span>
+              <span class="resume-chip">Blend &amp; Brew</span>
+            </div>
+            <div class="resume-card-actions">
+              <a href="assets/resume-sde.pdf" class="btn btn-primary btn-sm resume-download-btn" download="Shamira_Shaheen_SDE_Resume.pdf">
+                <i data-lucide="download"></i>
+                <span>Download SDE</span>
+              </a>
+              <a href="assets/resume-sde.pdf" class="btn btn-outline btn-sm resume-preview-btn" target="_blank" rel="noopener" aria-label="Preview SDE Resume">
+                <i data-lucide="external-link"></i>
+                <span>View</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- UI/UX Resume Card -->
+          <div class="resume-role-card glass-card" data-resume-role="uiux">
+            <div class="resume-card-top">
+              <div class="resume-role-icon icon-uiux">
+                <i data-lucide="layout"></i>
+              </div>
+              <span class="resume-role-badge">Design</span>
+            </div>
+            <h3 class="resume-role-title">UI/UX</h3>
+            <p class="resume-role-subtitle">UI/UX Designer</p>
+            <p class="resume-role-desc">Focused on user research, wireframing, prototyping in Figma, Design Thinking, and Human-Computer Interaction.</p>
+            <div class="resume-highlights">
+              <span class="resume-chip">Blend &amp; Brew</span>
+              <span class="resume-chip">Everloom</span>
+              <span class="resume-chip">LifeSaver</span>
+            </div>
+            <div class="resume-card-actions">
+              <a href="assets/resume-uiux.pdf" class="btn btn-primary btn-sm resume-download-btn" download="Shamira_Shaheen_UIUX_Resume.pdf">
+                <i data-lucide="download"></i>
+                <span>Download UI/UX</span>
+              </a>
+              <a href="assets/resume-uiux.pdf" class="btn btn-outline btn-sm resume-preview-btn" target="_blank" rel="noopener" aria-label="Preview UI/UX Resume">
+                <i data-lucide="external-link"></i>
+                <span>View</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- AR/VR Resume Card -->
+          <div class="resume-role-card glass-card" data-resume-role="arvr">
+            <div class="resume-card-top">
+              <div class="resume-role-icon icon-arvr">
+                <i data-lucide="box"></i>
+              </div>
+              <span class="resume-role-badge">XR</span>
+            </div>
+            <h3 class="resume-role-title">AR/VR</h3>
+            <p class="resume-role-subtitle">AR/VR Developer</p>
+            <p class="resume-role-desc">Focused on Unity, C#, XR Interaction Toolkit, OpenXR, Blender asset integration, and Meta Quest 3 simulations.</p>
+            <div class="resume-highlights">
+              <span class="resume-chip">LifeSaver</span>
+              <span class="resume-chip">Cultural Chronicles</span>
+              <span class="resume-chip">ChemSafe</span>
+            </div>
+            <div class="resume-card-actions">
+              <a href="assets/resume-arvr.pdf" class="btn btn-primary btn-sm resume-download-btn" download="Shamira_Shaheen_ARVR_Resume.pdf">
+                <i data-lucide="download"></i>
+                <span>Download AR/VR</span>
+              </a>
+              <a href="assets/resume-arvr.pdf" class="btn btn-outline btn-sm resume-preview-btn" target="_blank" rel="noopener" aria-label="Preview AR/VR Resume">
+                <i data-lucide="external-link"></i>
+                <span>View</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
          SECTION 10: CONTACT
          ========================================================================= -->
     <section class="section contact-section" id="contact">
@@ -828,6 +934,7 @@
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
+          <a href="#resume">Resume</a>
           <a href="#contact">Contact</a>
         </div>
       </div>

@@ -50,7 +50,7 @@ const portfolioData = {
       "Data Analyst",
       "Problem Solver"
     ],
-    resumePath: "assets/resume.pdf"
+    resumePath: "assets/resume-sde.pdf"
   },
 
   // Role Lens Switcher (Signature Feature)
@@ -62,7 +62,8 @@ const portfolioData = {
       summary: "Final-year Computer Science and Design student bridging screen UI/UX design, immersive AR/VR simulation, and data analytics. Translating human-centered Figma prototypes into interactive 3D virtual systems and data platforms using Unity, Unreal Engine, Python, and SQL.",
       projectOrder: ["lifesaver", "blend-brew", "astroinsight", "cultural-chronicles", "chemsafe", "everloom"],
       primarySkillTab: "uiux",
-      resumePath: "assets/resume.pdf"
+      resumePath: "assets/resume-sde.pdf",
+      resumeFile: "Shamira_Shaheen_SDE_Resume.pdf"
     },
     sde: {
       id: "sde",
@@ -71,7 +72,8 @@ const portfolioData = {
       summary: "Final-year Computer Science and Design student with hands-on experience in Python, Java, SQL, and interactive application development using Unity and AR/VR technologies. Strong foundation in Data Structures, Algorithms, and problem-solving, complemented by UI/UX expertise in Figma and user-centered design. Seeking opportunities in Software Development or UI/UX to build impactful digital products.",
       projectOrder: ["astroinsight", "lifesaver", "blend-brew", "chemsafe", "cultural-chronicles", "everloom"],
       primarySkillTab: "programming",
-      resumePath: "assets/resume-sde.pdf"
+      resumePath: "assets/resume-sde.pdf",
+      resumeFile: "Shamira_Shaheen_SDE_Resume.pdf"
     },
     uiux: {
       id: "uiux",
@@ -80,7 +82,8 @@ const portfolioData = {
       summary: "Final-year CSD student specializing in UI/UX and immersive AR/VR design, with hands-on experience translating Figma prototypes into functional, interactive interfaces using Unity. Combines strong visual design instincts with the technical ability to bring ideas to life. Seeking opportunities in UI/UX and AR/VR where design thinking and technology come together to create engaging user experiences.",
       projectOrder: ["blend-brew", "everloom", "lifesaver", "cultural-chronicles", "chemsafe", "astroinsight"],
       primarySkillTab: "uiux",
-      resumePath: "assets/resume-uiux.pdf"
+      resumePath: "assets/resume-uiux.pdf",
+      resumeFile: "Shamira_Shaheen_UIUX_Resume.pdf"
     },
     arvr: {
       id: "arvr",
@@ -89,7 +92,8 @@ const portfolioData = {
       summary: "Final-year CSD student specializing in UI/UX and immersive AR/VR design, with hands-on experience translating Figma prototypes into functional, interactive interfaces using Unity, Unreal Engine, Blender, and the XR Interaction Toolkit. Focused on healthcare simulations, emergency disaster training, and cultural heritage, enriched by industry internship experience at Fusion VR.",
       projectOrder: ["lifesaver", "chemsafe", "cultural-chronicles", "blend-brew", "everloom", "astroinsight"],
       primarySkillTab: "arvr",
-      resumePath: "assets/resume-arvr.pdf"
+      resumePath: "assets/resume-arvr.pdf",
+      resumeFile: "Shamira_Shaheen_ARVR_Resume.pdf"
     }
   },
 
@@ -763,7 +767,7 @@ const portfolioData = {
       },
       {
         keywords: ["resume", "cv", "download resume"],
-        response: "You can download Shamira's verified resume using the 'Download Resume' button. When switching Role Lenses (SDE, UI/UX, or AR/VR), the button automatically links to that specific tailored resume!"
+        response: "The navbar Resume button downloads Shamira's SDE resume. You can also download role-tailored resumes (SDE, UI/UX, or AR/VR) directly from the Resume section or by switching Role Lenses in the hero!"
       }
     ]
   }

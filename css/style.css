@@ -3853,6 +3853,141 @@ a.btn.btn-disabled {
 }
 
 /* --------------------------------------------------------------------------
+   RESUME SECTION (Role-Tailored Downloads: SDE, UI/UX, AR/VR)
+   -------------------------------------------------------------------------- */
+.resume-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .resume-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.resume-role-card {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.resume-role-card:hover {
+  transform: translateY(-4px);
+}
+
+.resume-role-card.active-role {
+  border-color: var(--accent-violet);
+  box-shadow: var(--shadow-glow);
+}
+
+.resume-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.resume-role-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-subtle);
+}
+
+.resume-role-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.resume-role-icon.icon-sde {
+  background: rgba(59, 130, 246, 0.14);
+  color: var(--accent-blue);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.resume-role-icon.icon-uiux {
+  background: rgba(236, 72, 153, 0.14);
+  color: var(--accent-magenta);
+  border-color: rgba(236, 72, 153, 0.35);
+}
+
+.resume-role-icon.icon-arvr {
+  background: rgba(139, 92, 246, 0.16);
+  color: var(--accent-violet);
+  border-color: rgba(139, 92, 246, 0.35);
+}
+
+.resume-role-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.resume-role-title {
+  font-size: 1.4rem;
+  margin-top: 0.25rem;
+}
+
+.resume-role-subtitle {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent-cyan);
+  margin-top: -0.35rem;
+}
+
+.resume-role-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  flex-grow: 1;
+}
+
+.resume-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.resume-chip {
+  font-size: 0.74rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-full);
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  color: var(--text-secondary);
+}
+
+.resume-card-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.resume-download-btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.resume-preview-btn {
+  justify-content: center;
+}
+
+/* --------------------------------------------------------------------------
    24. PRINT-FRIENDLY STYLESHEET (@media print)
    -------------------------------------------------------------------------- */
 @media print {
